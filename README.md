@@ -41,7 +41,13 @@ pass `overwrite: true`, so an agent cannot quietly replace your original.
 
 You need Node.js 22.13 or newer.
 
-**Claude Code**
+**Claude Code**, as a plugin (Claude Code 2.1.275 or later), inside a session:
+
+```
+/plugin install ondevicepdf --marketplace RaviChanduEdru/ondevicepdf-mcp
+```
+
+or as a plain MCP server, from your shell:
 
 ```bash
 claude mcp add ondevicepdf -- npx -y ondevicepdf-mcp

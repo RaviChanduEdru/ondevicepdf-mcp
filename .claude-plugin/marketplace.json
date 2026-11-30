@@ -1,0 +1,15 @@
+{
+  "name": "ondevicepdf",
+  "description": "OnDevicePDF plugins for Claude Code: PDF tools that run on your own machine.",
+  "owner": {
+    "name": "OnDevicePDF",
+    "url": "https://www.ondevicepdf.com"
+  },
+  "plugins": [
+    {
+      "name": "ondevicepdf",
+      "source": "./",
+      "description": "19 PDF tools that run on your own machine: merge, split, compress, protect, unlock, repair and more. Files are never uploaded."
+    }
+  ]
+}
