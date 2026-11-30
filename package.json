@@ -1,6 +1,6 @@
 {
   "name": "ondevicepdf-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PDF tools for AI agents that run on your own machine. Merge, split, compress, protect, unlock, repair, crop and more over MCP, with no uploads and no network.",
   "license": "MIT",
   "type": "module",

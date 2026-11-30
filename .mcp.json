@@ -2,7 +2,10 @@
   "mcpServers": {
     "ondevicepdf": {
       "command": "npx",
-      "args": ["-y", "ondevicepdf-mcp@0.1.0"]
+      "args": [
+        "-y",
+        "ondevicepdf-mcp@0.1.1"
+      ]
     }
   }
 }

@@ -1,9 +1,8 @@
 name: Publish
 
-# Push a version tag (for example v0.1.0) to publish the package to npm and
-# register it in the official MCP Registry. Needs one repository secret,
-# NPM_TOKEN (an npm "Granular access token" with publish rights for this
-# package). The MCP Registry needs no secret: it trusts GitHub's OIDC token.
+# Push a version tag (for example v0.1.1) to publish the package to npm and
+# register it in the official MCP Registry. No secrets: npm trusted publishing
+# and the MCP Registry both trust GitHub's OIDC token for this workflow.
 
 on:
   push:
@@ -39,6 +38,9 @@ jobs:
               process.exit(1);
             }" "$tag"
 
+      - name: npm 11.5 or newer (needed for trusted publishing)
+        run: npm install -g npm@^11.5.1 && npm -v
+
       - run: npm ci
       - run: npm test
 
@@ -49,8 +51,6 @@ jobs:
           else
             npm publish --provenance --access public
           fi
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # npm can take a few minutes to make a new package visible; the MCP
       # Registry checks npm, so wait until the version resolves.
