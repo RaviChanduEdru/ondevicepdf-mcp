@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RaviChanduEdru/ondevicepdf-mcp",
+  "title": "OnDevicePDF",
+  "description": "19 PDF tools (merge, split, compress, protect, unlock, repair) that run locally. No uploads.",
+  "repository": {
+    "url": "https://github.com/RaviChanduEdru/ondevicepdf-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.ondevicepdf.com/mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ondevicepdf-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

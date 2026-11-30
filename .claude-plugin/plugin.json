@@ -1,0 +1,14 @@
+{
+  "name": "ondevicepdf",
+  "displayName": "OnDevicePDF",
+  "description": "19 PDF tools that run on your own machine: merge, split, compress, protect, unlock, repair and more. Files are never uploaded.",
+  "version": "0.1.0",
+  "author": {
+    "name": "OnDevicePDF",
+    "url": "https://www.ondevicepdf.com"
+  },
+  "homepage": "https://www.ondevicepdf.com/mcp",
+  "repository": "https://github.com/RaviChanduEdru/ondevicepdf-mcp",
+  "license": "MIT",
+  "keywords": ["pdf", "merge", "split", "compress", "password", "offline", "privacy"]
+}

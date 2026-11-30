@@ -1,0 +1,59 @@
+{
+  "name": "ondevicepdf-mcp",
+  "version": "0.1.0",
+  "description": "PDF tools for AI agents that run on your own machine. Merge, split, compress, protect, unlock, repair, crop and more over MCP, with no uploads and no network.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ondevicepdf-mcp": "bin/ondevicepdf-mcp.js"
+  },
+  "main": "src/tools.js",
+  "exports": {
+    ".": "./src/tools.js",
+    "./server": "./src/server.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "pdf",
+    "merge-pdf",
+    "split-pdf",
+    "compress-pdf",
+    "pdf-password",
+    "offline",
+    "privacy",
+    "local",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://www.ondevicepdf.com/mcp",
+  "mcpName": "io.github.RaviChanduEdru/ondevicepdf-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaviChanduEdru/ondevicepdf-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@neslinesli93/qpdf-wasm": "0.3.1",
+    "@pdfsmaller/pdf-encrypt-lite": "1.2.0",
+    "jpeg-js": "0.4.4",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "zod": "^4.6.7"
+  }
+}
