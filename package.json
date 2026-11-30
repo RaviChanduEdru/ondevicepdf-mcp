@@ -21,10 +21,10 @@
     "server.json"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13"
   },
   "scripts": {
-    "test": "node --test \"test/*.test.js\""
+    "test": "node --test test/tools.test.js test/mcp.test.js test/zero-egress.test.js"
   },
   "keywords": [
     "mcp",

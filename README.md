@@ -39,7 +39,7 @@ pass `overwrite: true`, so an agent cannot quietly replace your original.
 
 ## Set up
 
-You need Node.js 20 or newer.
+You need Node.js 22.13 or newer.
 
 **Claude Code**
 
