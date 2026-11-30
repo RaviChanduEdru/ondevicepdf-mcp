@@ -42,10 +42,26 @@ jobs:
       - run: npm ci
       - run: npm test
 
-      - name: Publish to npm
-        run: npm publish --provenance --access public
+      - name: Publish to npm (skipped if this version is already on npm)
+        run: |
+          if npm view "$(node -p "require('./package.json').name")@${GITHUB_REF_NAME#v}" version >/dev/null 2>&1; then
+            echo "Already on npm; skipping."
+          else
+            npm publish --provenance --access public
+          fi
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      # npm can take a few minutes to make a new package visible; the MCP
+      # Registry checks npm, so wait until the version resolves.
+      - name: Wait for npm to serve the package
+        run: |
+          v="${GITHUB_REF_NAME#v}"; n="$(node -p "require('./package.json').name")"
+          for i in $(seq 1 30); do
+            [ "$(npm view "$n@$v" version 2>/dev/null)" = "$v" ] && exit 0
+            sleep 20
+          done
+          echo "npm still does not serve $n@$v"; exit 1
 
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
